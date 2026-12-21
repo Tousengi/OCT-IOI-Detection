@@ -1,0 +1,5 @@
+path: /path/to/datasets
+train: [train/images, val/images]
+val: [train/images, val/images]
+nc: 2
+names: ['cell','feather']
